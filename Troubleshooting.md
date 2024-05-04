@@ -1,5 +1,7 @@
 # Error: hBlock not installed
 
+![image](https://github.com/pesader/gnome-shell-extension-blocker/assets/65264536/8bb4df7b-1078-460e-bd02-20201792a703)
+
 Blocker depends on a utility named [hBlock](https://github.com/hectorm/hblock/) to work, so you will get a notification saying "Error: hBlock not installed" in case you try to use Blocker without installing it. Here is how you can install hBlock on some distros, using their package managers:
 
 ## Packages
